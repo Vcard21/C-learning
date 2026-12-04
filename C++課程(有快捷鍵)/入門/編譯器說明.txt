@@ -1,0 +1,31 @@
+編譯(翻譯)：將C++代碼的文本，編譯(翻譯)為計算機可以執行的程序(如.exe)
+進行翻譯動作，需要一個工具，稱之為編譯器
+
+黑馬課程選擇mingw
+
+這個工具是開源的，同時支援Mac OS Linux Windows
+
+下載方法：
+開啟來之後，安裝。之後會彈出第二個安裝見面。
+請下載
+1.mingw32-base (bin)
+2.mingw32-gcc-g++ (bin)
+左上角 installation
+1.apply change
+2.apply
+然後進入進階系統設定(windows搜尋進階系統設定)
+下方環境參數中的path
+新增min32的bin資料夾路徑
+例：D:\Min32\bin
+
+g++使用：
+開啟cmd
+先將cmd的對應位置更改為現在cpp檔案的位置
+然後輸入命令
+g++ Hello_Wrold.cpp -o Hello_World.exe
+
+如要使用.exe，可以直接輸入名字.exe使用(必須在cmd對應資料夾時)
+目前檔案在c槽
+
+詳細參考：
+https://www.yuque.com/xxcls/newcpp
